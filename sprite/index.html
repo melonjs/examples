@@ -1,99 +1,13 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>melonJS - Sprite</title>
-        <link rel="stylesheet" type="text/css" media="screen" href="index.css">
-    </head>
-    <body bgcolor="white">
-        <!-- Since import maps are not yet supported by all browsers, its is necessary to add the polyfill es-module-shims.js -->
-        <script async src="https://unpkg.com/es-module-shims/dist/es-module-shims.js"></script>
-        <script type="importmap">
-            {
-                "imports": {
-                    "melonjs": "https://cdn.jsdelivr.net/npm/melonjs/+esm",
-                    "debugPlugin" : "https://cdn.jsdelivr.net/npm/@melonjs/debug-plugin/dist/@melonjs/debug-plugin.min.js"
-                }
-            }
-        </script>
-        <!-- Canvas placeholder -->
-        <div id="screen"></div>
-        <!-- script -->
-        <script type="module">
-            import * as me from "melonjs";
-            import { DebugPanelPlugin } from "debugPlugin";
-            
-            me.device.onReady(function () {
-                // Initialize the video.
-                if (!me.video.init(1218, 562, {parent : "screen", scaleMethod : "flex", renderer : me.video.CANVAS})) {
-                    alert("Your browser does not support HTML5 canvas.");
-                    return;
-                }
-
-                // register the debug plugin
-                me.plugin.register(DebugPanelPlugin,  "debugPanel");
-
-                me.loader.preload([{
-                        name   : "monster",
-                        type   : "image",
-                        src    : "data/monster.png",
-                    }, {
-                        name   : "background",
-                        type   : "image",
-                        src    : "data/galaxy.png",
-                    }],
-                    // on load callback
-                    function () {
-
-                        // change to the default stage
-                        // Note: force change now since we are adding things straight away
-                        // outside of a proper stage object
-                        me.state.change(me.state.DEFAULT, true);
-
-                        // create 2 sprite instances
-                        var bg_sprite = new me.Sprite(
-                            me.game.viewport.width / 2 ,
-                            me.game.viewport.height / 2, {
-                                image : "background",
-                                anchorPoint : new me.Vector2d(0.5, 0.5)
-                        });
-                        // background is semi transparent
-                        bg_sprite.alpha = 0.5;
-
-                        // create 2 sprite instances
-                        var left_sprite = new me.Sprite(
-                            me.game.viewport.width / 2 - 125,
-                            me.game.viewport.height / 2, {
-                                image : "monster",
-                                anchorPoint : new me.Vector2d(0.5, 0.5)
-                        });
-                        left_sprite.scale(0.25);
-
-                        var right_sprite = new me.Sprite(
-                            me.game.viewport.width / 2 + 125,
-                            me.game.viewport.height / 2, {
-                                image : "monster",
-                                anchorPoint : new me.Vector2d(0.5, 0.5)
-                        });
-                        right_sprite.scale(0.75);
-
-                        // add a gray background layer
-                        me.game.world.addChild(new me.ColorLayer("background", "#202020"));
-
-                        // add all sprites to the scene
-                        me.game.world.addChild(bg_sprite);
-                        me.game.world.addChild(left_sprite);
-                        me.game.world.addChild(right_sprite);
-
-                        // subscribe to the main game loop event
-                        me.event.on(me.event.GAME_UPDATE, () => {
-                            bg_sprite.rotate(0.0125);
-                            left_sprite.rotate(0.05);
-                            right_sprite.rotate(-0.05);
-
-                        });
-                    }
-                );
-            });
-        </script>
-    </body>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Sprite · melonJS example</title>
+	<link rel="canonical" href="https://melonjs.github.io/melonJS/examples/sprite/">
+	<meta http-equiv="refresh" content="0; url=https://melonjs.github.io/melonJS/examples/sprite/">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+	<p>This page has moved to <a href="https://melonjs.github.io/melonJS/examples/sprite/">https://melonjs.github.io/melonJS/examples/sprite/</a>.</p>
+</body>
 </html>

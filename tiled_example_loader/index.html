@@ -1,56 +1,13 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>melonJS - Tiled example map loader</title>
-  <link rel="stylesheet" type="text/css" media="screen" href="index.css">
-  <meta id="viewport" name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+	<meta charset="utf-8">
+	<title>Tiled Map Loader · melonJS example</title>
+	<link rel="canonical" href="https://melonjs.github.io/melonJS/examples/tiled-map-loader/">
+	<meta http-equiv="refresh" content="0; url=https://melonjs.github.io/melonJS/examples/tiled-map-loader/">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 <body>
-    <!-- Canvas placeholder -->
-    <div id="map" style="float: inherit;">
-    <label for="tmx_map">Tiled example map loader:</label>
-    <select name="level_name" id="level_name">
-        <option value=1>Village</option>
-        <option value=2>Desert</option>
-        <option value=3>Sewers</option>
-        <option value=4>Isometric</option>
-        <option value=5>Orthogonal</option>
-        <option value=6>Perspective</option>
-        <option value=7>Hexagonal</option>
-        <option value=8>RPG Island</option>
-        <option value=9>Magic Land Dizzy</option>
-        <option value=10>jb-32 desert</option>
-        <option value=11>gameart2d desert</option>
-        <option value=12>gameboy space</option>
-        <option value=13>Island (rotated & animated tiles)</option>
-        <option value=14>desert (Infinite map)</option>
-        <option value=15>Space Base 1-B</option>
-    </select>
-    <label for="instructions ">(Use arrow keys or mouse wheel to scroll to the selected map)</label>
-    </div>
-
-    <div id="screen" style="float: inherit;">
-    </div>
-    <!-- Since import maps are not yet supported by all browsers, its is necessary to add the polyfill es-module-shims.js -->
-    <script async src="https://unpkg.com/es-module-shims@1.7.3/dist/es-module-shims.js"></script>
-    <script type="importmap">
-    {
-        "imports": {
-            "melonjs": "https://cdn.jsdelivr.net/npm/melonjs@16.1.3/+esm",
-            "tiled-inflate-plugin" : "https://cdn.jsdelivr.net/npm/@melonjs/tiled-inflate-plugin@1.1.2/dist/@melonjs/tiled-inflate-plugin.min.js"
-        }
-    }
-    </script>
-    <!-- Bootstrap -->
-    <script type="module">
-        import { device } from 'melonjs';
-        import onload from './js/index.js';
-
-        device.onReady(function onReady() {
-            onload();
-        });
-    </script>
+	<p>This page has moved to <a href="https://melonjs.github.io/melonJS/examples/tiled-map-loader/">https://melonjs.github.io/melonJS/examples/tiled-map-loader/</a>.</p>
 </body>
 </html>

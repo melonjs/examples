@@ -1,35 +1,13 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>melonJS - platformer example</title>
-  <link rel="stylesheet" type="text/css" media="screen" href="index.css">
-  <meta id="viewport" name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+	<meta charset="utf-8">
+	<title>Platformer · melonJS example</title>
+	<link rel="canonical" href="https://melonjs.github.io/melonJS/examples/platformer/">
+	<meta http-equiv="refresh" content="0; url=https://melonjs.github.io/melonJS/examples/platformer/">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 <body>
-  <!-- Since import maps are not yet supported by all browsers, its is necessary to add the polyfill es-module-shims.js -->
-  <script async src="https://unpkg.com/es-module-shims@1.7.3/dist/es-module-shims.js"></script>
-  <script type="importmap">
-      {
-          "imports": {
-              "melonjs": "https://cdn.jsdelivr.net/npm/melonjs@17/+esm",
-              "debugPlugin" : "https://cdn.jsdelivr.net/npm/@melonjs/debug-plugin/dist/@melonjs/debug-plugin.min.js"
-          }
-      }
-  </script>
-  <!-- Canvas placeholder -->
-  <div id="screen"></div>
-
-  <!-- Bootstrap -->
-  <script type="module">
-      import { device, Container } from "melonjs";
-      import onload from "./js/index.js";
-
-      device.onReady(() => {
-          device.pauseOnBlur = false;
-          onload();
-      });
-  </script>
+	<p>This page has moved to <a href="https://melonjs.github.io/melonJS/examples/platformer/">https://melonjs.github.io/melonJS/examples/platformer/</a>.</p>
 </body>
 </html>
